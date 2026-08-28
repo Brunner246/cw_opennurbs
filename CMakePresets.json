@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "local-base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "installDir": "${sourceDir}/out/install/${presetName}",
+      "toolchainFile": "D:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+      "architecture": {
+        "value": "x64",
+        "strategy": "external"
+      },
+      "cacheVariables": {
+        "CMAKE_C_COMPILER": "cl.exe",
+        "CMAKE_CXX_COMPILER": "cl.exe",
+        "VCPKG_TARGET_TRIPLET": "x64-windows"
+      },
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Windows"
+      }
+    },
+    {
+      "name": "local-debug",
+      "displayName": "Local Debug",
+      "inherits": "local-base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+    },
+    {
+      "name": "local-release",
+      "displayName": "Local Release",
+      "inherits": "local-base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" }
+    },
+    {
+      "name": "local-relwithdebinfo",
+      "displayName": "Local RelWithDebInfo",
+      "inherits": "local-base",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "RelWithDebInfo" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "local-debug", "configurePreset": "local-debug" },
+    { "name": "local-release", "configurePreset": "local-release" },
+    { "name": "local-relwithdebinfo", "configurePreset": "local-relwithdebinfo" }
+  ],
+  "testPresets": [
+    {
+      "name": "local-debug",
+      "configurePreset": "local-debug",
+      "output": { "outputOnFailure": true }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "nurbs-curve-circle",
+  "_comment": "An exact circle of radius 1000, not an approximation. Degree 2, 9 control points on the enclosing square, corner weights of sqrt(2)/2, and four double interior knots - one per quarter arc. This is what weights and knots buy you over a plain B-Spline.",
+  "curves": [
+    {
+      "type": "nurbs",
+      "degree": 2,
+      "controlPoints": [
+        [1000, 0, 0, 1.0],
+        [1000, 1000, 0, 0.7071067811865476],
+        [0, 1000, 0, 1.0],
+        [-1000, 1000, 0, 0.7071067811865476],
+        [-1000, 0, 0, 1.0],
+        [-1000, -1000, 0, 0.7071067811865476],
+        [0, -1000, 0, 1.0],
+        [1000, -1000, 0, 0.7071067811865476],
+        [1000, 0, 0, 1.0]
+      ],
+      "knots": [0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 4]
+    }
+  ]
+}

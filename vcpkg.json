@@ -1,0 +1,11 @@
+{
+  "name": "cw-opennurbs",
+  "version-string": "0.1.0",
+  "description": "Demo plugin: JSON -> openNURBS .3dm -> cadwork 3D import.",
+  "builtin-baseline": "b1b19307e2d2ec1eefbdb7ea069de7d4bcd31f01",
+  "dependencies": [
+    "cwapi3d",
+    "nlohmann-json",
+    "gtest"
+  ]
+}

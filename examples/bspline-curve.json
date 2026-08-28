@@ -1,0 +1,20 @@
+{
+  "name": "bspline-curve",
+  "_comment": "Degree 3, 7 control points, non-rational. The interior knot 0.5 is repeated 3 times (= degree), which drops continuity to C0 and puts a visible corner in the middle of the curve. Remove the knots array to get a clamped uniform vector and a smooth curve instead.",
+  "curves": [
+    {
+      "type": "bspline",
+      "degree": 3,
+      "controlPoints": [
+        [0, 0, 0],
+        [500, 1000, 0],
+        [1000, 0, 0],
+        [1500, 1000, 0],
+        [2000, 0, 0],
+        [2500, 1000, 0],
+        [3000, 0, 0]
+      ],
+      "knots": [0, 0, 0, 0, 0.5, 0.5, 0.5, 1, 1, 1, 1]
+    }
+  ]
+}

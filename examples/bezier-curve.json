@@ -1,0 +1,15 @@
+{
+  "name": "bezier-curve",
+  "_comment": "A Bezier is a single-span B-Spline: degree and knots follow from the control point count, so both may be omitted.",
+  "curves": [
+    {
+      "type": "bezier",
+      "controlPoints": [
+        [0, 0, 0],
+        [1000, 0, 800],
+        [2000, 1600, 800],
+        [3000, 1600, 0]
+      ]
+    }
+  ]
+}

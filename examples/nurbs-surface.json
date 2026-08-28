@@ -1,0 +1,35 @@
+{
+  "name": "nurbs-surface",
+  "_comment": "Bicubic 4x4 patch, non-rational. Control points are row-major: index u * vCount + v. Both knot vectors are the full clamped form (uCount + uDegree + 1 entries); omit them to get clamped uniform vectors.",
+  "surfaces": [
+    {
+      "uDegree": 3,
+      "vDegree": 3,
+      "uCount": 4,
+      "vCount": 4,
+      "controlPoints": [
+        [0, 0, 0],
+        [0, 1000, 0],
+        [0, 2000, 0],
+        [0, 3000, 0],
+
+        [1000, 0, 600],
+        [1000, 1000, 1200],
+        [1000, 2000, 1200],
+        [1000, 3000, 600],
+
+        [2000, 0, 600],
+        [2000, 1000, 1200],
+        [2000, 2000, 1200],
+        [2000, 3000, 600],
+
+        [3000, 0, 0],
+        [3000, 1000, 0],
+        [3000, 2000, 0],
+        [3000, 3000, 0]
+      ],
+      "uKnots": [0, 0, 0, 0, 1, 1, 1, 1],
+      "vKnots": [0, 0, 0, 0, 1, 1, 1, 1]
+    }
+  ]
+}

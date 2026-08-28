@@ -1,0 +1,24 @@
+# Project exclude paths
+/out/build/local-debug/
+/out/build/local-debug/.cmake/
+/out/build/local-debug/.ninja_deps
+/out/build/local-debug/.ninja_log
+/out/build/local-debug/_deps/opennurbs-build/
+/out/build/local-debug/_deps/opennurbs-subbuild/
+/out/build/local-debug/build.ninja
+/out/build/local-debug/cmake_install.cmake
+/out/build/local-debug/CMakeCache.txt
+/out/build/local-debug/CMakeFiles/
+/out/build/local-debug/compile_commands.json
+/out/build/local-debug/CTestTestfile.cmake
+/out/build/local-debug/cw_opennurbs.dll
+/out/build/local-debug/cw_opennurbs.exp
+/out/build/local-debug/cw_opennurbs.ilk
+/out/build/local-debug/cw_opennurbs.lib
+/out/build/local-debug/cw_opennurbs.pdb
+/out/build/local-debug/cw_opennurbs_core.lib
+/out/build/local-debug/DartConfiguration.tcl
+/out/build/local-debug/Testing/
+/out/build/local-debug/tests/
+/out/build/local-debug/vcpkg-manifest-install.log
+/out/build/local-debug/vcpkg_installed/
